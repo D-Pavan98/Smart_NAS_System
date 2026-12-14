@@ -1,0 +1,28 @@
+{
+  "name": "smart-adaptive-nas-database",
+  "version": "1.0.0",
+  "description": "Database configuration and migrations for Smart Adaptive NAS System",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "reset": "node scripts/reset.js",
+    "backup": "node scripts/backup.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "database",
+    "postgresql",
+    "migrations"
+  ],
+  "author": "",
+  "license": "MIT"
+}

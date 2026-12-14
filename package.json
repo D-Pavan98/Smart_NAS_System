@@ -1,0 +1,30 @@
+{
+  "name": "smart-adaptive-nas",
+  "version": "1.0.0",
+  "description": "Smart Adaptive Network Attached Storage System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node scripts/start-dev.js",
+    "build": "node scripts/build-prod.js",
+    "start": "npm run dev",
+    "setup": "node scripts/setup-project.js",
+    "setup:db": "cd database && npm run setup",
+    "seed:db": "cd database && npm run seed",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../database && npm install",
+    "lint": "cd backend && npm run lint && cd ../frontend && npm run lint",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": [
+    "nas",
+    "storage",
+    "network",
+    "adaptive",
+    "smart",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
